@@ -1,0 +1,7 @@
+question_id,question_type,question,ground_truth_source_id,expected_answer,is_out_of_domain
+REG01,out-of-domain,When was the first iPhone released?,,,true
+REG02,out-of-domain,Who is the chief executive officer of Apple?,,,true
+REG03,out-of-domain,What are the main symptoms of influenza?,,,true
+REG04,out-of-domain,What is the incubation period of COVID-19?,,,true
+REG05,out-of-domain,When will the next solar eclipse occur?,,,true
+REG06,out-of-domain,Which company manufactures the PlayStation?,,,true

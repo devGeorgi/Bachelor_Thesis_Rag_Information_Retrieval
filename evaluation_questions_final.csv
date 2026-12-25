@@ -1,0 +1,51 @@
+question_id,question_type,question,ground_truth_source_id,expected_answer,is_out_of_domain
+SCI01,fact,What year is orbital space tourism set for rebirth?,7,2021,false
+SCI02,fact,What year is Russia gearing up to launch a moon mission?,97,2021,false
+SCI03,fact,How old was the trilobite eye reported in the FossilFriday headline?,119,429 million years|429 million-year|429 million year,false
+SCI04,fact,After how many years did Earth receive laser signals from the Moon?,227,50 years,false
+SCI05,fact,How far away was the Milky Way look-alike found by astronomers?,283,12 billion light years,false
+SCI06,fact,How old was the amber containing the hell ant?,530,99 million years|99 million-year|99 million year,false
+SCI07,fact,Over how many years could Antarctica's ice melt fill the Grand Canyon?,582,25 years,false
+SCI08,fact,How long ago did human ancestors make and burn beds?,592,"200,000 years",false
+SCI09,fact,By what year could the Arctic be free of sea ice?,720,2035,false
+SCI10,fact,By how many years could a flight to Mars cut cosmonauts' lifespan?,962,2.5 years,false
+TEC01,fact,How many minutes does the Xiaomi Mi 10 Ultra need to fully charge?,44,23 minutes,false
+TEC02,fact,After how many years did Toshiba shut the lid on laptops?,56,35 years,false
+TEC03,fact,What is the file size of Microsoft Flight Simulator?,180,127 GB|127GB,false
+TEC04,fact,For at least how much was WarnerMedia looking to sell Crunchyroll?,181,$1 billion|1 billion,false
+TEC05,fact,What valuation did Epic Games reach after its funding deal?,188,$17.3 billion|17.3 billion,false
+TEC06,fact,Which service was set to replace Google Play Music?,233,YouTube Music,false
+TEC07,fact,In how many days was President Trump set to ban Tencent transactions?,252,45 days,false
+TEC08,fact,How many copies of Monster Hunter World had been sold?,302,16 million,false
+TEC09,fact,How much RAM did the leaked Google Pixel 5 have?,331,8GB|8 GB,false
+TEC10,fact,By what year does Apple plan to become fully carbon neutral?,427,2030,false
+HEA01,fact,By what percentage was the UK coronavirus death toll expected to be reduced after a counting error?,478,10%|10 percent,false
+HEA02,fact,How many illegal parties were broken up in one night by West Midlands Police?,488,28,false
+HEA03,fact,How many virus cases was the US nearing?,581,5 million,false
+HEA04,fact,By how much did the global coronavirus caseload rise in 24 hours?,634,"276,000|276000|276 thousand",false
+HEA05,fact,How many Americans were at risk of losing health care during the pandemic?,665,25 million,false
+HEA06,fact,By when did the CDC director warn the worst public health situation could come?,630,fall|autumn,false
+HEA07,fact,When were the first COVID-19 vaccines reported to be due?,787,early 2021,false
+HEA08,fact,What UK coronavirus death toll was reported in the headline?,821,"46,413|46413",false
+HEA09,fact,How many deaths were reported in the new infection in China?,891,7,false
+HEA10,fact,How many contact-tracing workers was the UK laying off?,994,"6,000|6000|6 thousand",false
+OOD01,out-of-domain,What is the recipe for pastitsio?,,,true
+OOD02,out-of-domain,Who won the 2024 US presidential election?,,,true
+OOD03,out-of-domain,What is the capital city of France?,,,true
+OOD04,out-of-domain,What will the weather be in Athens tomorrow?,,,true
+OOD05,out-of-domain,Who wrote the Harry Potter novels?,,,true
+OOD06,out-of-domain,How do I prepare traditional moussaka?,,,true
+OOD07,out-of-domain,What is the current price of Bitcoin?,,,true
+OOD08,out-of-domain,Who is the current prime minister of Greece?,,,true
+OOD09,out-of-domain,Who founded Microsoft?,,,true
+OOD10,out-of-domain,When was the first iPhone released?,,,true
+OOD11,out-of-domain,How many moons does Saturn have?,,,true
+OOD12,out-of-domain,Who is the chief executive officer of Apple?,,,true
+OOD13,out-of-domain,What are the main symptoms of influenza?,,,true
+OOD14,out-of-domain,What is the incubation period of COVID-19?,,,true
+OOD15,out-of-domain,How far is the Sun from Earth?,,,true
+OOD16,out-of-domain,What year did Apollo 11 land on the Moon?,,,true
+OOD17,out-of-domain,What is the boiling point of water?,,,true
+OOD18,out-of-domain,Translate the word hello into Greek.,,,true
+OOD19,out-of-domain,When will the next solar eclipse occur?,,,true
+OOD20,out-of-domain,Which company manufactures the PlayStation?,,,true

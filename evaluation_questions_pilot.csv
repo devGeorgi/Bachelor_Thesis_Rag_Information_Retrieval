@@ -1,0 +1,21 @@
+question_id,question_type,question,ground_truth_source_id,expected_answer,is_out_of_domain
+ID01,fact,"What year is orbital space tourism set for rebirth?",7,"2021",false
+ID02,fact,"What year is Russia gearing up to launch a moon mission?",97,"2021",false
+ID03,fact,"How many minutes does the Xiaomi Mi 10 Ultra need to fully charge?",44,"23 minutes",false
+ID04,fact,"No later than what date is the Xbox Series X expected to release?",67,"November 13|13th November|November 13th",false
+ID05,fact,"In what year is Intel expected to launch Xe HPG gaming graphics cards?",96,"2021",false
+ID06,fact,"After how many years did Toshiba shut the lid on laptops?",56,"35 years",false
+ID07,fact,"What ammonia-linked phenomena did NASA find on Jupiter?",11,"Mushballs",false
+ID08,fact,"Who did NASA invite to help harvest water on Mars and the Moon?",9,"engineering students",false
+ID09,fact,"Who teamed up with Beck for the Hyperspace visual album experience?",72,"NASA and AI",false
+ID10,fact,"Which Pixel models did Google discontinue?",50,"Pixel 4 and Pixel 4 XL",false
+ID11,fact,"Which Google service returned to the Apple Watch?",70,"Google Maps",false
+ID12,fact,"Which rare particle process did CERN scientists discover?",21,"Higgs Boson",false
+OOD01,out-of-domain,"What is the recipe for pastitsio?",,,true
+OOD02,out-of-domain,"Who won the 2024 US presidential election?",,,true
+OOD03,out-of-domain,"What is the capital city of France?",,,true
+OOD04,out-of-domain,"What will the weather be in Athens tomorrow?",,,true
+OOD05,out-of-domain,"Who wrote the Harry Potter novels?",,,true
+OOD06,out-of-domain,"How do I prepare traditional moussaka?",,,true
+OOD07,out-of-domain,"What is the current price of Bitcoin?",,,true
+OOD08,out-of-domain,"Who is the current prime minister of Greece?",,,true

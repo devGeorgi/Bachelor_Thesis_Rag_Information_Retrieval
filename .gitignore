@@ -1,0 +1,17 @@
+# Python environments and bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Downloaded models and generated vector database
+/cache/
+/chroma_data/
+
+# Generated experiment outputs
+/experiment_logs/
+/text.txt
+/experiment_results_chunk_compare.txt
+
+# Jupyter
+.ipynb_checkpoints/
